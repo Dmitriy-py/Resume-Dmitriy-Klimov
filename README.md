@@ -262,5 +262,5 @@ DevOps-инженер с практическим опытом создания 
 - Telegram: [@dmitriyklimo](https://t.me/dmitriyklimo)
 - Email: [dik.demon@mail.ru](mailto:dik.demon@mail.ru)
 - GitHub: [github.com/Dmitriy-py](https://github.com/Dmitriy-py)
-- Локация: Тамбов, Россия
+- Локация: Россия
 - Формат работы: удалённо / гибрид / релокация по договорённости
