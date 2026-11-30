@@ -13,7 +13,7 @@
 
 DevOps-инженер с практическим опытом создания лабораторной инфраструктуры, автоматизации CI/CD, контейнеризации приложений и работы с Kubernetes.
 
-Работаю с Linux, GitLab CI/CD, Podman, Docker, Kubernetes/K3s, Terraform, Ansible, Argo CD, Prometheus и Grafana. Развиваю проекты полного цикла: от настройки серверов и виртуализации до сборки OCI-образов, публикации в Registry и автоматического развёртывания сервисов.
+Работаю с Linux, GitLab CI/CD,Github CI/CD, Podman, Docker, Docker compose, Kubernetes/K3s, Kubernetes/K8s, Terraform, Ansible, Argo CD, Prometheus и Grafana. Развиваю проекты полного цикла: от настройки серверов и виртуализации до сборки OCI-образов, публикации в Registry и автоматического развёртывания сервисов.
 
 Инженерный бэкграунд в КИПиА помогает системно подходить к диагностике инцидентов, поиску первопричин проблем и документированию технических решений.
 
@@ -25,7 +25,7 @@ DevOps-инженер с практическим опытом создания 
 
 - Git: ветвление, merge, rebase, cherry-pick, разрешение конфликтов.
 - GitLab Self-Managed, GitLab CI/CD, GitHub, GitHub Actions.
-- Построение CI/CD-пайплайнов: `cleanup` → `build` → `push` → `deploy`.
+- Построение CI/CD-пайплайнов.
 - Работа с GitFlow и Trunk-Based Development.
 - Semantic Versioning.
 - GitLab Runner с Shell Executor.
