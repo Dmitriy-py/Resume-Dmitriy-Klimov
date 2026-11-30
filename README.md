@@ -128,7 +128,7 @@ DevOps-инженер с практическим опытом построен�
 `Python` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL` · `Kubernetes` · `K3s` · `Podman` · `GitLab CI/CD` · `OCI Registry` · `Prometheus Metrics API`
 
 Исходные проекты и другие практические работы:  
-[GitHub профиль Дмитрия Климова](https://github.com/Dmitriy-py)
+[GitHub профиль Дмитрий Климов](https://github.com/Dmitriy-py)
 
 ---
 
