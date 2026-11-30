@@ -2,10 +2,10 @@
 
 # Дмитрий Климов — DevOps Engineer
 
-📍 Россия · Готов к удалённой работе  
+📍 Тамбов, Россия · Готов к удалённой работе / гибридному формату / релокации по договорённости  
 📧 Email: [dik.demon@mail.ru](mailto:dik.demon@mail.ru)  
 💬 Telegram: [@dmitriyklimo](https://t.me/dmitriyklimo)  
-🐙 GitHub: [Dmitriy-py](https://github.com/Dmitriy-py)  
+🐙 GitHub: [github.com/Dmitriy-py](https://github.com/Dmitriy-py)  
 
 ---
 
@@ -13,7 +13,7 @@
 
 DevOps-инженер с практическим опытом создания лабораторной инфраструктуры, автоматизации CI/CD, контейнеризации приложений и работы с Kubernetes.
 
-Работаю с Linux, GitLab CI/CD,Github Actions, Podman, Docker, Docker compose, Kubernetes/K3s, Terraform, Ansible, Argo CD, Prometheus и Grafana. Развиваю проекты полного цикла: от настройки серверов и виртуализации до сборки OCI-образов, публикации в Registry и автоматического развёртывания сервисов.
+Работаю с Linux, GitLab CI/CD, GitHub Actions, Podman, Docker, Docker Compose, Kubernetes, K3s, Terraform, Ansible, Argo CD, Prometheus и Grafana. Развиваю проекты полного цикла: от настройки серверов и виртуализации до сборки OCI-образов, публикации в Registry и автоматического развёртывания сервисов.
 
 Инженерный бэкграунд в КИПиА помогает системно подходить к диагностике инцидентов, поиску первопричин проблем и документированию технических решений.
 
@@ -25,10 +25,10 @@ DevOps-инженер с практическим опытом создания 
 
 - Git: ветвление, merge, rebase, cherry-pick, разрешение конфликтов.
 - GitLab Self-Managed, GitLab CI/CD, GitHub, GitHub Actions.
-- Построение CI/CD-пайплайнов.
-- Работа с GitFlow и Trunk-Based Development.
-- Semantic Versioning.
+- Построение CI/CD-пайплайнов: `cleanup` → `build` → `push` → `deploy`.
 - GitLab Runner с Shell Executor.
+- GitFlow и Trunk-Based Development.
+- Semantic Versioning.
 
 ### Контейнеризация и OCI Registry
 
@@ -38,7 +38,7 @@ DevOps-инженер с практическим опытом создания 
 - Multi-stage builds.
 - OCI/Docker Registry.
 - Сборка, тегирование и публикация контейнерных образов.
-- Работа с локальным insecure Registry.
+- Локальный insecure OCI Registry.
 - Настройка получения OCI-образов Kubernetes/K3s из локального Registry.
 - Диагностика и очистка Podman build-кэша.
 
@@ -47,17 +47,18 @@ DevOps-инженер с практическим опытом создания 
 - Kubernetes, K3s.
 - Deployment, Pod, Service, Namespace, NodePort.
 - PersistentVolumeClaim, StorageClass, ConfigMap, Secret.
-- Resource Requests и Limits.
-- Диагностика `Pending`, `CrashLoopBackOff`, Events и логов Pod.
+- Requests/Limits.
+- Диагностика состояний `Pending`, `CrashLoopBackOff`, Kubernetes Events и логов Pod.
 - Работа с Kubernetes API через Python Kubernetes Client.
 - Helm: установка и настройка приложений.
 - Argo CD и GitOps-подход к развёртыванию приложений.
-- Nginx Ingress.
+- Nginx Ingress Controller.
 
 ### IaC и автоматизация
 
-- Terraform: инфраструктура в Yandex Cloud.
+- Terraform: создание инфраструктуры в Yandex Cloud.
 - Ansible: inventory, playbooks, roles.
+- Kubespray: развертывание Kubernetes-кластера.
 - Bash-скрипты для автоматизации задач.
 - Python для автоматизации и интеграции с API.
 - YAML-манифесты Kubernetes и GitLab CI/CD.
@@ -67,8 +68,8 @@ DevOps-инженер с практическим опытом создания 
 - Prometheus и Grafana.
 - cAdvisor.
 - Kubernetes Metrics API (`metrics.k8s.io`).
-- Метрики CPU/RAM для Kubernetes Pods.
-- Loki / Promtail — базовый практический опыт.
+- Метрики CPU/RAM Kubernetes Pods.
+- Loki / Promtail.
 - Анализ логов контейнеров и Kubernetes Events.
 
 ### Linux, сети и базы данных
@@ -107,7 +108,7 @@ DevOps-инженер с практическим опытом создания 
 - Управление количеством реплик Deployment.
 - Удаление Deployment и Service через интерфейс.
 - Создание Namespace через web-интерфейс.
-- Quick Templates для развёртывания:
+- Quick Templates для подготовки развёртывания:
   - Nginx;
   - Redis;
   - PostgreSQL;
@@ -119,12 +120,15 @@ DevOps-инженер с практическим опытом создания 
   - PersistentVolumeClaim;
   - Resource Requests/Limits.
 - Доступ к развёрнутым приложениям через NodePort.
-- Успешный деплой Nginx в K3s и проверка доступа через браузер.
+- Полный цикл развёртывания Nginx в K3s протестирован:
+  создание PersistentVolumeClaim, Deployment и Service, назначение NodePort,
+  запуск Pod на worker-ноде и открытие приложения в браузере.
 
 ### CI/CD и доставка приложения
 
 - GitLab CI/CD pipeline.
-- Автоматическая очистка неиспользуемого Podman build-кэша.
+- GitLab Runner с Shell Executor и Podman.
+- Реализована отдельная CI-стадия очистки неиспользуемого Podman build-кэша для контроля потребления дискового пространства GitLab Runner.
 - Сборка backend OCI-образа через Podman.
 - Сборка frontend OCI-образа через Podman.
 - Публикация образов в локальный OCI Registry.
@@ -169,24 +173,37 @@ DevOps-инженер с практическим опытом создания 
 
 ---
 
-## Дипломный проект: Infrastructure as Code и CI/CD в Yandex Cloud
+## Дипломный проект: Infrastructure as Code, Kubernetes и Observability в Yandex Cloud
 
-Развернул инфраструктуру и автоматизированный процесс поставки приложения в облачной среде.
+**Репозиторий:**  
+[github.com/Dmitriy-py/Graduation-project](https://github.com/Dmitriy-py/Graduation-project)
+
+Спроектировал и развернул Kubernetes-инфраструктуру в Yandex Cloud с применением Infrastructure as Code, Configuration as Code, CI/CD и стека наблюдаемости.
 
 ### Реализовано
 
-- Создание инфраструктуры в Yandex Cloud через Terraform.
-- Настройка серверов и сервисов через Ansible.
-- Развёртывание Kubernetes-окружения.
-- Контейнеризация приложения.
-- Настройка CI/CD pipeline.
-- Работа с облачной сетью и виртуальными машинами.
-- Настройка мониторинга.
-- Документирование инфраструктурных решений.
+- Создание облачной инфраструктуры в Yandex Cloud через Terraform:
+  - VPC;
+  - master/control-plane node;
+  - worker-ноды Kubernetes.
+- Развёртывание Kubernetes-кластера через Kubespray и Ansible.
+- Настройка containerd как container runtime.
+- Настройка Calico CNI для сетевого взаимодействия Kubernetes-кластера.
+- Развёртывание Nginx Ingress Controller.
+- Настройка внешнего доступа к сервисам через Ingress и NodePort.
+- Настройка CI/CD в GitHub Actions:
+  - сборка контейнерного образа;
+  - публикация в Yandex Container Registry;
+  - автоматическое развёртывание Kubernetes Deployment, Service и Ingress.
+- Развёртывание observability-стека:
+  - Prometheus для сбора метрик;
+  - Grafana для визуализации;
+  - Loki и Promtail для централизованного сбора и анализа логов.
+- Подготовка Kubernetes-манифестов и документации по развёртыванию инфраструктуры.
 
 ### Стек
 
-`Yandex Cloud` · `Terraform` · `Ansible` · `Kubernetes` · `Docker` · `GitHub Actions` · `Prometheus` · `Grafana`
+`Yandex Cloud` · `Terraform` · `Ansible` · `Kubespray` · `Kubernetes` · `containerd` · `Calico` · `Nginx Ingress Controller` · `GitHub Actions` · `Yandex Container Registry` · `Prometheus` · `Grafana` · `Loki` · `Promtail`
 
 ---
 
