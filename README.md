@@ -2,6 +2,8 @@
 
 # Дмитрий Климов — DevOps Engineer
 
+# Дмитрий Климов — DevOps Engineer
+
 **Тамбов, Россия** · Готов к удалённой работе, гибридному формату и релокации по договорённости  
 **Email:** [dik.demon@mail.ru](mailto:dik.demon@mail.ru)  
 **Telegram:** [@dmitriyklimo](https://t.me/dmitriyklimo)  
@@ -11,11 +13,46 @@
 
 ## Профессиональный профиль
 
-DevOps-инженер с практическим опытом построения лабораторной инфраструктуры, автоматизации CI/CD, контейнеризации приложений и работы с Kubernetes.
+DevOps-инженер с практическим опытом оптимизации инфраструктуры, построения внутренних платформ для разработки и вычислений, автоматизации CI/CD, контейнеризации и работы с Kubernetes.
 
-Работаю с Linux, GitLab CI/CD, GitHub Actions, Podman, Docker, Kubernetes, Terraform, Ansible, Argo CD, Prometheus и Grafana. Развиваю проекты полного цикла: от настройки серверов и виртуализации до сборки OCI-образов, публикации в Registry и автоматического развёртывания сервисов.
+На текущем месте работы консолидировал парк из более чем 10 мини-серверов в 1–3 производительных узла, организовал rootless-изоляцию сервисов и защищённый доступ через WireGuard. Спроектировал и внедрил платформу для команды ML-разработчиков на базе JupyterHub и Dask с использованием общих GPU-ресурсов.
 
-Технический бэкграунд в КИПиА помогает системно подходить к диагностике проблем, анализировать причины сбоев и документировать принятые решения.
+Работаю с Linux, GitLab CI/CD, GitHub Actions, Podman, Docker, Docker Compose, Kubernetes, K3s, Terraform, Ansible, Argo CD, Helm, Prometheus и Grafana. Имею инженерный бэкграунд в КИПиА, системно подхожу к диагностике инцидентов, поиску первопричин проблем и документированию решений.
+
+---
+
+## Опыт работы
+
+### DevOps Engineer / Infrastructure Engineer
+
+**Akatosphera** · 09.2026 — настоящее время
+
+#### Оптимизация инфраструктуры и вычислительных ресурсов
+
+- Консолидировал парк из более чем 10 разрозненных мини-серверов в 1–3 производительных узла.
+- Снизил сложность сопровождения инфраструктуры и высвободил вычислительные ресурсы.
+- Организовал запуск сервисов в rootless-режиме с изоляцией Docker/Docker Compose-окружений по системным пользователям.
+- Настроил защищённый доступ к внутренним сервисам через WireGuard VPN.
+- Работал с Linux-серверами, сетевой связностью, доступом к сервисам и контейнерной инфраструктурой.
+
+#### Платформа для ML-разработки и распределённых вычислений
+
+- Спроектировал и внедрил внутреннюю платформу для команды из 8–10 ML-разработчиков.
+- Развернул JupyterHub и JupyterLab для работы разработчиков через веб-интерфейс.
+- Настроил Dask Scheduler для распределения вычислительных задач.
+- Организовал использование общих GPU-ресурсов: 2–3 видеокарты.
+- Снизил простои оборудования и конфликты при совместном использовании GPU.
+- Автоматизировал настройку и сопровождение инфраструктуры.
+
+#### Автоматизация и доставка приложений
+
+- Использовал Terraform для описания инфраструктуры.
+- Использовал Ansible для настройки серверов и сервисов.
+- Разворачивал приложения в Kubernetes/K3s.
+- Применял Argo CD и GitOps-подход для доставки приложений.
+- Упаковывал приложения в Helm charts.
+- Использовал GitHub Actions для интеграции и сборки.
+- Работал с Python, Bash, Nginx и сервисами Yandex Cloud.
 
 ---
 
@@ -37,21 +74,21 @@ DevOps-инженер с практическим опытом построен�
 - Dockerfile и Containerfile.
 - Multi-stage builds.
 - OCI/Docker Registry.
-- Сборка, тегирование и публикация OCI-образов.
-- Локальный insecure Registry.
+- Сборка, тегирование и публикация контейнерных образов.
+- Локальный insecure OCI Registry.
 - Настройка доступа Kubernetes/K3s к локальному Registry.
 - Диагностика и очистка Podman build-кэша.
 
-### Kubernetes и GitOps
+### Kubernetes, Helm и GitOps
 
 - Kubernetes, K3s.
 - Deployment, Pod, Service, Namespace, NodePort.
 - PersistentVolumeClaim, StorageClass, ConfigMap, Secret.
-- Requests и Limits.
+- Resource Requests и Limits.
 - Диагностика состояний `Pending`, `CrashLoopBackOff`, Kubernetes Events и логов Pod.
-- Работа с Kubernetes API через Python Kubernetes Client.
-- Helm: установка и настройка приложений.
-- Argo CD и GitOps-подход к развёртыванию приложений.
+- Kubernetes API и Python Kubernetes Client.
+- Helm charts: установка, настройка и развёртывание приложений.
+- Argo CD и GitOps-подход.
 - Nginx Ingress Controller.
 
 ### IaC и автоматизация
@@ -68,7 +105,7 @@ DevOps-инженер с практическим опытом построен�
 - Prometheus и Grafana.
 - cAdvisor.
 - Kubernetes Metrics API (`metrics.k8s.io`).
-- Сбор и отображение CPU/RAM-метрик Kubernetes Pods.
+- Сбор и визуализация CPU/RAM-метрик Kubernetes Pods.
 - Loki и Promtail.
 - Анализ логов контейнеров и Kubernetes Events.
 
@@ -79,6 +116,7 @@ DevOps-инженер с практическим опытом построен�
 - Nginx, reverse proxy.
 - WireGuard VPN.
 - PostgreSQL, MySQL, Redis.
+- JupyterHub, JupyterLab, Dask Scheduler.
 - Базовое знакомство с RabbitMQ и ClickHouse.
 
 ---
@@ -89,7 +127,7 @@ DevOps-инженер с практическим опытом построен�
 
 Веб-приложение для мониторинга Kubernetes/K3s-кластера и запуска типовых сервисов через интерфейс.
 
-Проект развёрнут в собственной лабораторной инфраструктуре. Frontend и backend приложения работают в отдельных rootless Podman-окружениях, а шаблонные приложения разворачиваются в K3s-кластере через Kubernetes API.
+Проект развернут в собственной DevOps-лаборатории. Frontend и backend работают в отдельных rootless Podman-окружениях, а шаблонные приложения разворачиваются в K3s-кластере через Kubernetes API.
 
 ### Реализовано
 
@@ -107,9 +145,9 @@ DevOps-инженер с практическим опытом построен�
 - Удаление Deployment и Service через интерфейс.
 - Создание Namespace через веб-интерфейс.
 - Quick Templates для Nginx, Redis, PostgreSQL, MongoDB и Python.
-- Создание Kubernetes Deployment, Service, PersistentVolumeClaim.
-- Добавление Resource Requests/Limits для разворачиваемых контейнеров.
-- Доступ к сервисам через NodePort.
+- Создание Kubernetes Deployment, Service и PersistentVolumeClaim.
+- Добавление Resource Requests/Limits для запускаемых контейнеров.
+- Доступ к развернутым сервисам через NodePort.
 - Проверен полный цикл развёртывания Nginx в K3s: Deployment, Service, NodePort, запуск Pod на worker-ноде и открытие сервиса в браузере.
 
 ### CI/CD и доставка
@@ -121,14 +159,11 @@ DevOps-инженер с практическим опытом построен�
 - Автоматический деплой backend и frontend после успешной сборки.
 - Backend и frontend запускаются от отдельных системных пользователей.
 - При деплое используется `--pull=always`.
-- Добавлена CI-стадия очистки неиспользуемого Podman build-кэша для контроля места на GitLab Runner.
+- Реализована отдельная CI-стадия очистки неиспользуемого Podman build-кэша для контроля места на GitLab Runner.
 
 ### Стек
 
 `Python` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL` · `Kubernetes` · `K3s` · `Podman` · `GitLab CI/CD` · `OCI Registry` · `Prometheus Metrics API`
-
-Исходные проекты и другие практические работы:  
-[GitHub профиль Дмитрий Климов](https://github.com/Dmitriy-py)
 
 ---
 
@@ -153,7 +188,7 @@ DevOps-инженер с практическим опытом построен�
 - Настройка NodePort-доступа к Kubernetes-сервисам.
 - Мониторинг и диагностика Kubernetes Pods.
 - Получение CPU/RAM-метрик через Metrics API.
-- Контроль использования дискового пространства и Podman build-кэша.
+- Контроль дискового пространства и Podman build-кэша.
 
 ### Стек
 
@@ -166,7 +201,7 @@ DevOps-инженер с практическим опытом построен�
 **Репозиторий:**  
 [github.com/Dmitriy-py/Graduation-project](https://github.com/Dmitriy-py/Graduation-project)
 
-Дипломный практикум по развёртыванию Kubernetes-инфраструктуры в Yandex Cloud с использованием Infrastructure as Code, Configuration as Code, CI/CD и инструментов наблюдаемости.
+Дипломный проект по развёртыванию Kubernetes-инфраструктуры в Yandex Cloud с использованием Infrastructure as Code, Configuration as Code, CI/CD и инструментов наблюдаемости.
 
 ### Реализовано
 
@@ -181,7 +216,7 @@ DevOps-инженер с практическим опытом построен�
 - Настройка доступа к сервисам через Ingress и NodePort.
 - Настройка CI/CD в GitHub Actions:
   - сборка контейнерного образа;
-  - публикация образа в Yandex Container Registry;
+  - публикация в Yandex Container Registry;
   - автоматическое развёртывание Kubernetes Deployment, Service и Ingress.
 - Развёртывание observability-стека:
   - Prometheus для сбора метрик;
@@ -213,7 +248,7 @@ DevOps-инженер с практическим опытом построен�
 - Мониторинг и логирование.
 - Yandex Cloud.
 
-Профиль обучения:  
+**Подтверждение обучения:**  
 [netolo.gy/drFy](https://netolo.gy/drFy)
 
 ### Инженер КИПиА
@@ -224,10 +259,10 @@ DevOps-инженер с практическим опытом построен�
 
 ## Дополнительная информация
 
-- Умею работать с Linux-консолью и технической документацией.
 - Системно подхожу к диагностике инцидентов.
 - Ищу первопричины проблем, а не только устраняю симптомы.
 - Документирую настройки и инфраструктурные решения.
+- Имею практический опыт работы с Linux-консолью.
 - Понимаю основы Agile-подходов и командной разработки.
 - Русский язык — родной.
 - Английский — чтение технической документации и базовое профессиональное общение.
@@ -236,13 +271,11 @@ DevOps-инженер с практическим опытом построен�
 
 ## Интересующие позиции
 
-- Junior DevOps Engineer.
 - DevOps Engineer.
 - Cloud / Infrastructure Engineer.
+- Platform Engineer.
 - Linux System Administrator с развитием в DevOps.
-- SRE Intern / Junior SRE.
-
-Готов развиваться в production-инфраструктуре и работать с Linux, CI/CD, контейнеризацией, Kubernetes, IaC, мониторингом и облачной инфраструктурой.
+- Junior/Middle SRE.
 
 ---
 
