@@ -2,8 +2,6 @@
 
 # Дмитрий Климов — DevOps Engineer
 
-# Дмитрий Климов — DevOps Engineer
-
 **Тамбов, Россия** · Готов к удалённой работе, гибридному формату и релокации по договорённости  
 **Email:** [dik.demon@mail.ru](mailto:dik.demon@mail.ru)  
 **Telegram:** [@dmitriyklimo](https://t.me/dmitriyklimo)  
